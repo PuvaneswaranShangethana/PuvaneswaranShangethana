@@ -51,11 +51,13 @@ Responsive E-Commerce Web Application.
 ## 📊 GitHub Stats
 
 <p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=PuvaneswaranShangethana&show_icons=true&theme=github_dark&hide_border=true" />
+</p>
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=PuvaneswaranShangethana&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
+## 💻 Most Used Languages
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PuvaneswaranShangethana&layout=compact&theme=github_dark&hide_border=true"/>
-
+<p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=PuvaneswaranShangethana&layout=compact&theme=github_dark&hide_border=true" />
 </p>
 
 ---
