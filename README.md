@@ -11,7 +11,6 @@ I'm passionate about designing and developing innovative software solutions. I e
 - 👯 I'm looking to collaborate on Open Source, Web Development, Mobile App Development, and AI projects.
 - 🤝 I'm looking for help with Cloud Computing, System Design, and Artificial Intelligence.
 - 💬 Ask me about Flutter, Python, Firebase, React, HTML, CSS, JavaScript, and Software Engineering.
-- 📫 How to reach me: **your.email@example.com**
 - ⚡ Fun fact: I love turning ideas into real-world software solutions.
 
 ---
@@ -19,7 +18,7 @@ I'm passionate about designing and developing innovative software solutions. I e
 ## 🛠️ Languages & Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=java,python,dart,flutter,react,html,css,javascript,nodejs,fastapi,firebase,mysql,git,github,vscode,figma" />
+  <img src="https://skillicons.dev/icons?i=java,python,dart,flutter,react,html,css,javascript,nodejs,fastapi,firebase,mysql,git,github,vscode,figma" />
 </p>
 
 ---
@@ -27,11 +26,8 @@ I'm passionate about designing and developing innovative software solutions. I e
 ## 📊 GitHub Stats
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PuvaneswaranShangethana&show_icons=true&theme=tokyonight"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PuvaneswaranShangethana&layout=compact&theme=tokyonight"/>
 </p>
 
 ---
@@ -39,7 +35,7 @@ I'm passionate about designing and developing innovative software solutions. I e
 ## 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight"/>
+  <img src="https://streak-stats.demolab.com?user=PuvaneswaranShangethana&theme=tokyonight"/>
 </p>
 
 ---
@@ -47,17 +43,13 @@ I'm passionate about designing and developing innovative software solutions. I e
 ## 🌐 Connect with Me
 
 <p align="left">
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+  <a href="https://github.com/PuvaneswaranShangethana" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:your.email@example.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+  <a href="https://www.linkedin.com/in/shangethana11" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 </p>
 
 ---
