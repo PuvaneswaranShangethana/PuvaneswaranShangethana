@@ -29,7 +29,7 @@ I have completed my BEng (Hons) Software Engineering academic studies at London 
 - 🤝 Open to collaboration, internships and entry-level software engineering opportunities.
 - 📍 Based in Sri Lanka | Open to on-site, hybrid and remote opportunities.
 
-## 🛠️ Technical Skills
+## 🛠️ Technical Skills (Curated)
 
 ### Programming Languages
 
@@ -59,7 +59,15 @@ I have completed my BEng (Hons) Software Engineering academic studies at London 
 
 ---
 
-## 🚀 Featured Projects
+## 💻 Languages Detected in My Public Code
+
+<!-- AUTO_LANGUAGES_START -->
+*Language statistics will appear after the first automated refresh.*
+<!-- AUTO_LANGUAGES_END -->
+
+---
+
+## 🚀 Featured Projects (Selected)
 
 ### 🛡️ SafeSphere AI
 
@@ -103,6 +111,16 @@ A group academic project for which I independently developed the complete functi
 
 ---
 
+## 🆕 Recently Updated Public Projects
+
+<!-- AUTO_PROJECTS_START -->
+*The latest public projects will appear after the first automated refresh.*
+<!-- AUTO_PROJECTS_END -->
+
+[View all my public repositories](https://github.com/PuvaneswaranShangethana?tab=repositories)
+
+---
+
 ## 🎯 Current Focus
 
 - Building a professional developer portfolio.
@@ -112,6 +130,8 @@ A group academic project for which I independently developed the complete functi
 - Exploring responsible technology entrepreneurship and product development.
 
 ## 📈 GitHub Activity
+
+The detected languages and public project list above refresh automatically through GitHub Actions. Selected project descriptions and verified skills are maintained separately.
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=PuvaneswaranShangethana&theme=github-dark&hide_border=true" alt="GitHub contribution streak" />
