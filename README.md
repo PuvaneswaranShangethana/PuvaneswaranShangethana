@@ -62,7 +62,14 @@ I have completed my BEng (Hons) Software Engineering academic studies at London 
 ## 💻 Languages Detected in My Public Code
 
 <!-- AUTO_LANGUAGES_START -->
-*Language statistics will appear after the first automated refresh.*
+| Language | Share of detected code |
+| --- | ---: |
+| JavaScript | 45.5% |
+| C\# | 33.3% |
+| CSS | 20.5% |
+| HTML | 0.6% |
+
+*Based on GitHub's language byte totals across my own active public repositories. This reflects repository contents, not proficiency.*
 <!-- AUTO_LANGUAGES_END -->
 
 ---
@@ -114,7 +121,14 @@ A group academic project for which I independently developed the complete functi
 ## 🆕 Recently Updated Public Projects
 
 <!-- AUTO_PROJECTS_START -->
-*The latest public projects will appear after the first automated refresh.*
+| Repository | Description | Main language | Last push |
+| --- | --- | --- | --- |
+| [shangethana-brand-portfolio](https://github.com/PuvaneswaranShangethana/shangethana-brand-portfolio) | Project details in repository | CSS | 2026-09-03 |
+| [YathraDepotX](https://github.com/PuvaneswaranShangethana/YathraDepotX) | A full-stack Smart Public Transport Depot Management System built with React, Node\.js, Express, and MySQL\. | JavaScript | 2026-07-12 |
+| [SmartMedPharmacy](https://github.com/PuvaneswaranShangethana/SmartMedPharmacy) | A desktop pharmacy management system built with C\#, Windows Forms, SQL Server, and ADO\.NET\. | C\# | 2026-07-10 |
+| [test-esoft](https://github.com/PuvaneswaranShangethana/test-esoft) | this is first project | — | 2024-12-04 |
+
+*Showing up to 10 recently updated, non-fork, non-archived public repositories.*
 <!-- AUTO_PROJECTS_END -->
 
 [View all my public repositories](https://github.com/PuvaneswaranShangethana?tab=repositories)
