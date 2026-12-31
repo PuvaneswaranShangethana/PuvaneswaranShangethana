@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="222" viewBox="0 0 1200 222" role="img"><title>Who am I? Shangethana Puvaneswaran</title>
+<defs>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090f12"/><stop offset=".55" stop-color="#132320"/><stop offset="1" stop-color="#0b2729"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#d6a657" stop-opacity=".27"/><stop offset="1" stop-color="#d6a657" stop-opacity="0"/></radialGradient>
+ <radialGradient id="mintglow"><stop stop-color="#29d39c" stop-opacity=".21"/><stop offset="1" stop-color="#29d39c" stop-opacity="0"/></radialGradient>
+ <radialGradient id="marble" cx=".23" cy=".15" r=".98"><stop stop-color="#516657"/><stop offset=".36" stop-color="#253e39"/><stop offset=".8" stop-color="#142827"/><stop offset="1" stop-color="#0c191b"/></radialGradient>
+ <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3d4" stop-opacity=".86"/><stop offset=".35" stop-color="#dcbb80" stop-opacity=".28"/><stop offset=".75" stop-color="#72e5bb" stop-opacity=".24"/><stop offset="1" stop-color="#9bf6d3" stop-opacity=".76"/></linearGradient>
+ <linearGradient id="prism" x2="1" y2="0"><stop stop-color="#f5d294"/><stop offset=".5" stop-color="#f5e6c4"/><stop offset="1" stop-color="#73ecc2"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8dcbd" stop-opacity=".19"/><stop offset=".55" stop-color="#b6cfbd" stop-opacity=".055"/><stop offset="1" stop-color="#adffe0" stop-opacity=".085"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff1b5"/><stop offset=".42" stop-color="#f4bd62"/><stop offset=".7" stop-color="#a87538"/><stop offset="1" stop-color="#ffe0a3"/></linearGradient>
+ </defs>
+<defs><clipPath id="round"><rect width="1200" height="222" rx="26"/></clipPath></defs><g clip-path="url(#round)"><rect width="1200" height="222" rx="26" fill="url(#base)"/><ellipse cx="120.0" cy="22.200000000000003" rx="840.0" ry="155.39999999999998" fill="url(#glow)"/><ellipse cx="1128.0" cy="190.92" rx="708.0" ry="170.94" fill="url(#mintglow)"/>
+<rect x="1" y="1" width="1198" height="220" rx="25" fill="none" stroke="url(#rim)" stroke-width="1.4"/>
+<path d="M-30 185Q340 -30 700 138T1240 78" fill="none" stroke="#ddc181" stroke-width="36" stroke-opacity=".085"/>
+<rect x="17" y="17" width="1166" height="188" rx="23" fill="url(#glass)" stroke="url(#rim)"/>
+<text x="46" y="57" text-anchor="start" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#e7c78b" letter-spacing=".6">Who am I?</text>
+<rect x="170.6" y="37" width="2.3" height="24" rx="1" fill="#83f4c1"/>
+<text x="46" y="115" text-anchor="start" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#f9f7ef" letter-spacing=".6">SHANGETHANA PUVANESWARAN</text>
+<text x="48" y="151" text-anchor="start" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="url(#prism)" >Aspiring AI Software Engineer  ·  Full-Stack Developer</text>
+<text x="48" y="181" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#c5d1c9" >Building beyond boundaries.</text>
+<ellipse cx="1060" cy="188" rx="70" ry="11" fill="#040b0b" opacity=".46"/>
+<circle cx="1060" cy="111" r="94" fill="url(#mintglow)"/>
+<ellipse cx="1060" cy="111" rx="102" ry="35" fill="none" stroke="#edcc8c" stroke-width="1" stroke-opacity=".36" transform="rotate(-18 1060 111)"/>
+<ellipse cx="1060" cy="111" rx="96" ry="30" fill="none" stroke="#79f0bd" stroke-opacity=".32" transform="rotate(36 1060 111)"/>
+<polygon points="1060.0,42.9 1007.8,114.6 1076.4,120.3" fill="#497963" fill-opacity="0.39" stroke="#f4e7bc" stroke-opacity=".61" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1060.0,186.4 1076.4,120.3 1007.8,114.6" fill="#3a7465" fill-opacity="0.42" stroke="#f4e7bc" stroke-opacity=".61" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1060.0,42.9 1076.4,120.3 1119.7,106.9" fill="#d8bc77" fill-opacity="0.43" stroke="#f4e7bc" stroke-opacity=".61" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1060.0,186.4 1119.7,106.9 1076.4,120.3" fill="#35584b" fill-opacity="0.47" stroke="#f4e7bc" stroke-opacity=".61" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1060.0,42.9 1035.9,97.3 1007.8,114.6" fill="#d9f4d8" fill-opacity="0.51" stroke="#f4e7bc" stroke-opacity=".61" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1060.0,186.4 1007.8,114.6 1035.9,97.3" fill="#d1ad63" fill-opacity="0.55" stroke="#f4e7bc" stroke-opacity=".61" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1060.0,42.9 1119.7,106.9 1035.9,97.3" fill="#8cf2bd" fill-opacity="0.56" stroke="#f4e7bc" stroke-opacity=".61" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1060.0,186.4 1035.9,97.3 1119.7,106.9" fill="#259579" fill-opacity="0.59" stroke="#f4e7bc" stroke-opacity=".61" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="1060" cy="111" r="29" fill="#11201d" fill-opacity=".69" stroke="url(#rim)" stroke-width="1.5"/>
+<text x="1060" y="119" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="url(#prism)" >SP</text>
+<circle cx="1093.7" cy="147.8" r="7" fill="#83f5bf" opacity=".12"/><circle cx="1093.7" cy="147.8" r="2.8" fill="#dcf9db"/>
+<circle cx="959.9" cy="103.5" r="7" fill="#83f5bf" opacity=".12"/><circle cx="959.9" cy="103.5" r="2.8" fill="#dcf9db"/>
+<circle cx="1127.4" cy="81.7" r="7" fill="#83f5bf" opacity=".12"/><circle cx="1127.4" cy="81.7" r="2.8" fill="#dcf9db"/>
+</g></svg>

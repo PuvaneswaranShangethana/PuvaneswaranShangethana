@@ -1,24 +1,11 @@
-# Installing Beyond Boundaries
+# Install the Obsidian Emerald Tech Orbit profile
 
-This package is for your GitHub **profile repository**, NOT your Vercel portfolio repository.
+1. Open or clone your PUBLIC GitHub profile repository, named exactly `PuvaneswaranShangethana/PuvaneswaranShangethana`. Do not copy these files to the Vercel portfolio repository.
+2. Copy the package contents into the root of the profile repository; keep `README.md`, `assets`, `scripts`, and `.github` together. Replace previous files if prompted.
+3. Commit and push. Open your public profile to view the new design.
+4. In the profile repository, open Actions > Refresh profile activity > Run workflow. The included workflow refreshes real GitHub data daily using the built-in GitHub Actions token; if permitted, it commits updated statistics, graphs and trophies to this repository. Until the first successful run, graphs show pending placeholders rather than invented metrics. The automated update is optional.
+5. If the SVG animation is unavailable, substitute `./assets/tech-orbit.gif` for `./assets/tech-orbit.svg` in README.md to use the pre-rendered animation. For a reduced-motion static carousel, substitute `./assets/tech-orbit-static.svg` for `./assets/tech-orbit.svg` in README.md.
 
-1. Sign in to GitHub. A profile README lives in the public repository named exactly as your username: `PuvaneswaranShangethana/PuvaneswaranShangethana`.
-2. If the repository already exists, clone it to a new folder and keep the original README in Git history. Otherwise, create a public repository called `PuvaneswaranShangethana` (initializing a README is fine), then clone it.
-3. Copy the package contents into the repository root. Make sure `README.md` and the `assets` folder are side by side. Do not put them inside a nested folder. Include `.github` and `scripts` only if you want automatic activity updates.
-4. Commit and push the new README and asset files. Visit your public GitHub profile to view it.
+The SVG carousel uses continuous SMIL animation; modern browsers support this in SVG images, but GitHub image rendering can vary. It has a visible static starting layout when animation is unavailable. All stack tools are from your own CV; it does not claim all 36 tools in the supplied reference. The 3D GitHub milestone trophies update with your real public repo, star, follower and contribution data. Bronze, silver and gold thresholds are custom milestones, not official GitHub achievements. Project descriptions are omitted because the Portfolio button links to the full project catalogue.
 
-## Optional activity dashboard
-
-The included workflow refreshes the cards once daily (04:20 UTC, approximately 09:50 Sri Lanka time) and on manual request. It uses the built-in GitHub Actions token and writes only `assets/activity.svg`, `assets/graphs.svg` and `assets/github-trophies.svg`. It does not require a personal access token, publish LinkedIn posts, or edit your portfolio.
-
-After publishing, open your profile repository > Actions > Refresh profile activity > Run workflow. The initial graphs show pending states instead of invented statistics. Career trophies reflect documented personal milestones; GitHub milestone trophies are custom, not official GitHub awards.
-
-If the workflow cannot push, review Actions repository permissions and any branch protection. Only give the workflow contents write permission on this profile repository if you want it to make these automated commits. Do not change broad organization security settings. You may omit the workflow entirely and the rest of the profile will work.
-
-## Assets
-
-The original project cards and cover are local SVG images, so no API is needed to display the design. External shields.io badges may depend on that service; the links remain available in the footer. Tech icons reused from the portfolio's Devicon collection include its license. The four project links originate from your existing portfolio project data.
-
-## Maintenance
-
-Edit the README or its local SVG assets to update your profile and project cards. The activity workflow updates the graphs and GitHub milestone cards, not career trophies or project entries.
+The included `scripts/build_orbit.py` regenerates the editable carousel and its static alternative; `scripts/build_intro.py` generates the animated introduction and its static poster. Pass --gif to build the carousel GIF, or --animate to build the intro GIF (requires Inkscape and FFmpeg). To disable motion, use profile-cover.svg and tech-orbit-static.svg instead of the animated assets. Tech artwork comes from the existing Devicon collection (license included), three icons supplied in your reference SVG, and purpose-built labelled medallions for other technologies.

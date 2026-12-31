@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 250 53" width="250" height="53" role="img"><title>PORTFOLIO</title>
+<defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090f12"/><stop offset=".54" stop-color="#132320"/><stop offset="1" stop-color="#0b2729"/></linearGradient>
+    <radialGradient id="violet"><stop stop-color="#b08b4e" stop-opacity=".61"/><stop offset=".67" stop-color="#b08b4e" stop-opacity=".13"/><stop offset="1" stop-color="#b08b4e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cyan"><stop stop-color="#2ace95" stop-opacity=".46"/><stop offset=".7" stop-color="#2ace95" stop-opacity=".09"/><stop offset="1" stop-color="#2ace95" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rose"><stop stop-color="#bd9652" stop-opacity=".29"/><stop offset="1" stop-color="#bd9652" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#f5e9c7" stop-opacity=".22"/><stop offset=".48" stop-color="#c8dcb4" stop-opacity=".07"/><stop offset="1" stop-color="#d5fff0" stop-opacity=".035"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9d4a4" stop-opacity=".65"/><stop offset=".43" stop-color="#e8c480" stop-opacity=".13"/><stop offset=".82" stop-color="#8bebc1" stop-opacity=".24"/><stop offset="1" stop-color="#a1f5cd" stop-opacity=".5"/></linearGradient>
+    <linearGradient id="prism" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#f3dfb1"/><stop offset=".42" stop-color="#e5d5ac"/><stop offset="1" stop-color="#7ce9bc"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff3b3"/><stop offset=".36" stop-color="#ffd084"/><stop offset=".58" stop-color="#b8772b"/><stop offset="1" stop-color="#ffdb92"/></linearGradient>
+    </defs>
+<defs><clipPath id="panelclip"><rect width="250" height="53" rx="30"/></clipPath></defs><g clip-path="url(#panelclip)"><rect width="250" height="53" rx="30" fill="url(#base)"/>
+<ellipse cx="55.0" cy="8.48" rx="160.0" ry="45.05" fill="url(#violet)"/>
+<ellipse cx="230.0" cy="43.46" rx="112.5" ry="48.760000000000005" fill="url(#cyan)"/>
+<ellipse cx="107.5" cy="58.300000000000004" rx="100.0" ry="31.799999999999997" fill="url(#rose)"/>
+<rect x=".8" y=".8" width="248.4" height="51.4" rx="29" fill="none" stroke="url(#edge)" stroke-width="1.6"/>
+<rect x="2" y="7" width="246" height="49" rx="24" fill="#060e0c" opacity=".28"/><rect x="2" y="2" width="246" height="49" rx="24" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.5"/><path d="M26 3H224" stroke="#f6ebd1" stroke-opacity=".35" stroke-linecap="round"/>
+<text x="22" y="35" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#86ebbd" text-anchor="start" >↗</text>
+<text x="55" y="34" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#f5f3ea" text-anchor="start" >PORTFOLIO</text>
+</g></svg>
