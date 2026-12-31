@@ -64,7 +64,7 @@ I have completed my BEng (Hons) Software Engineering academic studies at London 
 <!-- AUTO_LANGUAGES_START -->
 | Language | Share of detected code |
 | --- | ---: |
-| JavaScript | 45.5% |
+| JavaScript | 45.6% |
 | C\# | 33.3% |
 | CSS | 20.5% |
 | HTML | 0.6% |
@@ -123,10 +123,10 @@ A group academic project for which I independently developed the complete functi
 <!-- AUTO_PROJECTS_START -->
 | Repository | Description | Main language | Last push |
 | --- | --- | --- | --- |
+| [SafeSphereAI-Showcase](https://github.com/PuvaneswaranShangethana/SafeSphereAI-Showcase) | Official project showcase of SafeSphere AI, an AI-driven personal safety assistance system integrating mobile technology and IoT\. Academic prototype with future product developm\.\.\. | — | 2026-12-31 |
+| [SmartMedPharmacy](https://github.com/PuvaneswaranShangethana/SmartMedPharmacy) | A database-driven pharmacy management desktop application developed using C\#, Windows Forms, \.NET, SQL Server and ADO\.NET, supporting pharmacy operations and customer purchasing\.\.\. | C\# | 2026-12-31 |
+| [YathraDepotX](https://github.com/PuvaneswaranShangethana/YathraDepotX) | A full-stack smart public transport depot management system developed using React\.js, Node\.js, Express\.js, Bootstrap 5, MySQL and REST APIs\. | JavaScript | 2026-12-31 |
 | [shangethana-brand-portfolio](https://github.com/PuvaneswaranShangethana/shangethana-brand-portfolio) | Project details in repository | CSS | 2026-09-03 |
-| [YathraDepotX](https://github.com/PuvaneswaranShangethana/YathraDepotX) | A full-stack Smart Public Transport Depot Management System built with React, Node\.js, Express, and MySQL\. | JavaScript | 2026-07-12 |
-| [SmartMedPharmacy](https://github.com/PuvaneswaranShangethana/SmartMedPharmacy) | A desktop pharmacy management system built with C\#, Windows Forms, SQL Server, and ADO\.NET\. | C\# | 2026-07-10 |
-| [test-esoft](https://github.com/PuvaneswaranShangethana/test-esoft) | this is first project | — | 2024-12-04 |
 
 *Showing up to 10 recently updated, non-fork, non-archived public repositories.*
 <!-- AUTO_PROJECTS_END -->
