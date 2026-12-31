@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 169" role="img" aria-labelledby="title">
+<title id="title">YathraDepotX — Full stack · Academic project</title>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0d1b2d"/><stop offset="1" stop-color="#192743"/></linearGradient><radialGradient id="halo"><stop stop-color="#73baff" stop-opacity=".19"/><stop offset="1" stop-color="#73baff" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="558" height="167" rx="15" fill="url(#g)" stroke="#3a5274" stroke-width="1.5"/>
+<circle cx="473" cy="91" r="74" fill="url(#halo)"/><circle cx="473" cy="91" r="58" fill="none" stroke="#73baff" stroke-opacity=".28" stroke-dasharray="2 8"/>
+<path d="M23 31h58" stroke="#73baff" stroke-width="4" stroke-linecap="round"/>
+<text x="23" y="82" fill="#eef4ff" font-family="Arial,sans-serif" font-size="28" font-weight="700">YathraDepotX</text>
+<text x="24" y="113" fill="#73baff" font-family="Arial,sans-serif" font-size="16">Full stack · Academic project</text>
+<path d="M23 138h338" stroke="#42536f" stroke-width="1"/>
+<rect x="433" y="61" width="80" height="54" rx="12" fill="none" stroke="#73baff" stroke-width="3"/><path d="M445 76h56v21h-56zM438 116v10m70-10v10" stroke="#73baff" stroke-width="2" fill="none"/><circle cx="449" cy="113" r="6" fill="#73baff"/><circle cx="497" cy="113" r="6" fill="#73baff"/>
+</svg>

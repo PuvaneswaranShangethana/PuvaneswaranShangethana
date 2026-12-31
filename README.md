@@ -1,177 +1,101 @@
-<h1 align="center">Hi, I'm Shangethana Puvaneswaran 👋</h1>
-
-<h3 align="center">Software Engineering | Aspiring AI Software Engineer | Full-Stack Development</h3>
-
 <p align="center">
-  Building intelligent software solutions that make a meaningful difference.
+  <img src="./assets/beyond-boundaries.svg" width="100%" alt="Shangethana Puvaneswaran – Building beyond boundaries. Software engineering, AI systems and full-stack development." />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shangethana">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/PuvaneswaranShangethana">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <img src="https://img.shields.io/badge/Open_to_Work-238636?style=for-the-badge" alt="Open to Work" />
+  <a href="https://shangethana-portfolio.vercel.app"><img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-123454?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Explore my portfolio" /></a>
+  <a href="https://www.linkedin.com/in/shangethana"><img src="https://img.shields.io/badge/LINKEDIN-164B81?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:shangethana@gmail.com"><img src="https://img.shields.io/badge/CONTACT-6854AA?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
 </p>
 
----
+## From ideas to intelligent systems
 
-## 👩‍💻 About Me
+I'm **Shangethana Puvaneswaran**, an aspiring AI software engineer and full-stack developer based in Sri Lanka. I build software that combines practical engineering, intelligent services and real-world problem-solving.
 
-I have completed my BEng (Hons) Software Engineering academic studies at London Metropolitan University through ESOFT Metro Campus and hold a Pearson BTEC Higher National Diploma in Computing (Software Engineering), awarded with Merit and seven Distinctions.
+- **Education:** BEng (Hons) Software Engineering — academic work completed; formal programme completion expected February 2027. London Metropolitan University, via ESOFT.
+- **Foundation:** Pearson BTEC HND in Computing (Software Engineering), Merit with seven Distinctions.
+- **Exploring:** AI integration, machine learning, backend engineering, and full-stack software architecture.
+- **Open to:** Intern, trainee, associate and junior software engineering opportunities.
 
-- 💡 Interested in artificial intelligence, software engineering and full-stack application development.
-- 🛠️ Hands-on experience building web, mobile and desktop applications, REST APIs and database-driven systems.
-- 🌱 Currently strengthening my software engineering skills through practical projects and AI integration.
-- 🚀 Developing academic innovations towards real-world software products.
-- 🤝 Open to collaboration, internships and entry-level software engineering opportunities.
-- 📍 Based in Sri Lanka | Open to on-site, hybrid and remote opportunities.
+## Engineering toolkit
 
-## 🛠️ Technical Skills (Curated)
-
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cs,java,js,dart,php&theme=dark" alt="Python, C#, Java, JavaScript, Dart and PHP" />
-</p>
-
-### Frontend, Backend & Application Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,flutter,fastapi,nodejs,express,dotnet&perline=9&theme=dark" alt="HTML, CSS, Bootstrap, React, Flutter, FastAPI, Node.js, Express and .NET" />
-</p>
-
-### Databases & Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,firebase,git,github,visualstudio,vscode,figma&theme=dark" alt="MySQL, Firebase, Git, GitHub, Visual Studio, Visual Studio Code and Figma" />
-</p>
-
-| Area | Skills |
-| --- | --- |
-| AI Integration | Generative AI, conversational AI, Google Gemini |
-| Databases | MySQL, Microsoft SQL Server, Firebase Firestore |
-| Desktop Development | C#, Windows Forms, .NET, ADO.NET |
-| Software Engineering | OOP, MVC, SDLC, REST APIs, CRUD, debugging and testing |
-| IoT | ESP32, Bluetooth Low Energy (BLE), hardware-software integration |
-
----
-
-## 💻 Languages Detected in My Public Code
-
-<!-- AUTO_LANGUAGES_START -->
-| Language | Share of detected code |
-| --- | ---: |
-| JavaScript | 45.6% |
-| C\# | 33.3% |
-| CSS | 20.5% |
-| HTML | 0.6% |
-
-*Based on GitHub's language byte totals across my own active public repositories. This reflects repository contents, not proficiency.*
-<!-- AUTO_LANGUAGES_END -->
-
----
-
-## 🚀 Featured Projects (Selected)
-
-### 🛡️ SafeSphere AI
-
-**AI-Driven Personal Safety Assistance System**
-
-Individual final-year project integrating an intelligent mobile safety application, backend services, administrative monitoring and an IoT-assisted safety prototype.
-
-**Technologies:** Python · FastAPI · Flutter · Dart · React.js · Firebase · ESP32
-
-**Status:** Academic prototype completed; future product development planned.
-
-### 🌍 VoyantraAI
-
-**AI-Powered Sri Lanka Travel & Tourism Platform**
-
-An academic project continued independently towards a publicly accessible digital travel platform, combining conversational AI with full-stack web development.
-
-**Technologies:** Python · FastAPI · React.js · MySQL · Gemini AI · Firebase · REST APIs
-
-**Status:** Ongoing independent development.
-
-### 💊 SmartMedPharmacy
-
-**Pharmacy Management System**
-
-A database-driven desktop application supporting pharmacy operations, medicine management, customer authentication and purchasing workflows.
-
-**Technologies:** C# · .NET · Windows Forms · SQL Server · ADO.NET
-
-**Status:** Completed academic project.
-
-### 🚌 YathraDepotX
-
-**Smart Public Transport Depot Management System**
-
-A group academic project for which I independently developed the complete functional software system, including frontend, backend and database integration.
-
-**Technologies:** React.js · JavaScript · Bootstrap · Node.js · Express.js · MySQL · REST APIs
-
-**Status:** Completed group academic project.
-
----
-
-## 🆕 Recently Updated Public Projects
-
-<!-- AUTO_PROJECTS_START -->
-| Repository | Description | Main language | Last push |
-| --- | --- | --- | --- |
-| [SafeSphereAI-Showcase](https://github.com/PuvaneswaranShangethana/SafeSphereAI-Showcase) | Official project showcase of SafeSphere AI, an AI-driven personal safety assistance system integrating mobile technology and IoT\. Academic prototype with future product developm\.\.\. | — | 2026-12-31 |
-| [SmartMedPharmacy](https://github.com/PuvaneswaranShangethana/SmartMedPharmacy) | A database-driven pharmacy management desktop application developed using C\#, Windows Forms, \.NET, SQL Server and ADO\.NET, supporting pharmacy operations and customer purchasing\.\.\. | C\# | 2026-12-31 |
-| [YathraDepotX](https://github.com/PuvaneswaranShangethana/YathraDepotX) | A full-stack smart public transport depot management system developed using React\.js, Node\.js, Express\.js, Bootstrap 5, MySQL and REST APIs\. | JavaScript | 2026-12-31 |
-| [shangethana-brand-portfolio](https://github.com/PuvaneswaranShangethana/shangethana-brand-portfolio) | Project details in repository | CSS | 2026-09-03 |
-
-*Showing up to 10 recently updated, non-fork, non-archived public repositories.*
-<!-- AUTO_PROJECTS_END -->
-
-[View all my public repositories](https://github.com/PuvaneswaranShangethana?tab=repositories)
-
----
-
-## 🎯 Current Focus
-
-- Building a professional developer portfolio.
-- Developing and improving practical software projects.
-- Strengthening AI integration, full-stack engineering, software testing and deployment skills.
-- Preparing for technical interviews and entry-level software engineering roles.
-- Exploring responsible technology entrepreneurship and product development.
-
-## 📈 GitHub Activity
-
-The detected languages and public project list above refresh automatically through GitHub Actions. Selected project descriptions and verified skills are maintained separately.
+| Area | Technologies and practices |
+| :--- | :--- |
+| AI & intelligent systems | Python · Gemini AI · Scikit-learn · Logistic Regression |
+| Web & APIs | React · JavaScript · HTML · CSS · Node.js · Express.js · FastAPI · REST APIs |
+| Mobile & IoT | Flutter · Dart · Android · ESP32 · Bluetooth Low Energy |
+| Databases & desktop | SQL · MySQL · SQL Server · Firebase · Firestore · C# · .NET · Java · Windows Forms |
+| Engineering practices | OOP · MVC · Git · GitHub · Agile · Testing · Debugging · Software Architecture |
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=PuvaneswaranShangethana&theme=github-dark&hide_border=true" alt="GitHub contribution streak" />
+  <img src="./assets/tech/python.svg" width="40" height="40" alt="Python" /> &nbsp;
+  <img src="./assets/tech/react.svg" width="40" height="40" alt="React" /> &nbsp;
+  <img src="./assets/tech/javascript.svg" width="40" height="40" alt="JavaScript" /> &nbsp;
+  <img src="./assets/tech/fastapi.svg" width="40" height="40" alt="FastAPI" /> &nbsp;
+  <img src="./assets/tech/nodejs.svg" width="40" height="40" alt="Node.js" /> &nbsp;
+  <img src="./assets/tech/flutter.svg" width="40" height="40" alt="Flutter" /> &nbsp;
+  <img src="./assets/tech/dart.svg" width="40" height="40" alt="Dart" /> &nbsp;
+  <img src="./assets/tech/csharp.svg" width="40" height="40" alt="C#" /> &nbsp;
+  <img src="./assets/tech/java.svg" width="40" height="40" alt="Java" /> &nbsp;
+  <img src="./assets/tech/mysql.svg" width="40" height="40" alt="MySQL" /> &nbsp;
+  <img src="./assets/tech/firebase.svg" width="40" height="40" alt="Firebase" /> &nbsp;
+  <img src="./assets/tech/git.svg" width="40" height="40" alt="Git" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PuvaneswaranShangethana&theme=github-dark&hide_border=true" alt="GitHub activity graph" />
-</p>
+## Selected engineering projects
 
-[Explore my repositories](https://github.com/PuvaneswaranShangethana?tab=repositories)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PuvaneswaranShangethana/SafeSphereAI-Showcase"><img src="./assets/safesphere.svg" width="100%" alt="SafeSphere AI – AI and IoT personal safety prototype" /></a>
+      <p><strong>SafeSphere AI</strong> — integrated personal safety prototype featuring AI risk prediction, SOS, fall detection, an ESP32 wearable and phone-assisted communication.</p>
+      <p><code>Flutter</code> <code>FastAPI</code> <code>Firebase</code> <code>ESP32</code></p>
+      <a href="https://github.com/PuvaneswaranShangethana/SafeSphereAI-Showcase"><strong>View project →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PuvaneswaranShangethana/VoyantraAI-Showcase"><img src="./assets/voyantra.svg" width="100%" alt="VoyantraAI – AI travel assistance platform" /></a>
+      <p><strong>VoyantraAI</strong> — Sri Lanka travel and tourism platform with Gemini-powered conversational assistance; undergoing independent refinement.</p>
+      <p><code>React</code> <code>Python</code> <code>FastAPI</code> <code>Gemini</code></p>
+      <a href="https://github.com/PuvaneswaranShangethana/VoyantraAI-Showcase"><strong>View project →</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PuvaneswaranShangethana/YathraDepotX"><img src="./assets/yathra.svg" width="100%" alt="YathraDepotX – full-stack transport depot system" /></a>
+      <p><strong>YathraDepotX</strong> — database-driven public transport depot management system with integrated user interfaces and RESTful backend.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MySQL</code></p>
+      <a href="https://github.com/PuvaneswaranShangethana/YathraDepotX"><strong>View project →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PuvaneswaranShangethana/SmartMedPharmacy"><img src="./assets/smartmed.svg" width="100%" alt="SmartMedPharmacy – pharmacy desktop application" /></a>
+      <p><strong>SmartMedPharmacy</strong> — desktop software for pharmacy administration and customer workflows, medicine search, ordering and database management.</p>
+      <p><code>C#</code> <code>.NET</code> <code>WinForms</code> <code>SQL Server</code></p>
+      <a href="https://github.com/PuvaneswaranShangethana/SmartMedPharmacy"><strong>View project →</strong></a>
+    </td>
+  </tr>
+</table>
+
+**More about my work:** [Visit my live portfolio](https://shangethana-portfolio.vercel.app) · [Explore my repositories](https://github.com/PuvaneswaranShangethana?tab=repositories)
+
+## Building in motion
+
+<a href="https://github.com/PuvaneswaranShangethana">
+  <img src="./assets/activity.svg" width="100%" alt="GitHub activity and contributions dashboard; the profile workflow refreshes this from GitHub." />
+</a>
+
+## What I'm working toward
+
+- Strengthen my software engineering foundations and practical system design skills.
+- Build and deploy useful AI-powered applications with thoughtful user experiences.
+- Continue learning through projects, testing, documentation and collaboration.
 
 ---
 
-## 🤝 Let's Connect
-
-I'm open to Intern, Trainee, Associate and Junior Software Engineer opportunities, including AI and full-stack development roles.
+<p align="center"><strong>Building beyond boundaries.</strong><br/>
+Turning curiosity into code, and code into solutions.</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shangethana">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-  <a href="https://github.com/PuvaneswaranShangethana">
-    <img src="https://img.shields.io/badge/View_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub" />
-  </a>
+  <a href="https://shangethana-portfolio.vercel.app">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/shangethana">LinkedIn</a> ·
+  <a href="mailto:shangethana@gmail.com">Email</a>
 </p>
-
----
-
-<p align="center"><b>Learn. Build. Innovate. Improve.</b></p>

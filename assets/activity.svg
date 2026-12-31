@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 345" role="img" aria-labelledby="title desc">
+<title id="title">Building in motion — GitHub activity</title>
+<desc id="desc">Awaiting first activity workflow refresh. No metrics displayed yet.</desc>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0c182b"/><stop offset="1" stop-color="#1d2544"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="343" rx="22" fill="url(#g)" stroke="#3d5579" stroke-width="1.5"/>
+<path d="M33 27h64" stroke="#72e2ef" stroke-width="4" stroke-linecap="round"/>
+<text x="34" y="58" font-size="24" font-family="Arial,sans-serif" font-weight="700" fill="#f1f6ff">GitHub activity</text>
+<text x="34" y="100" fill="#9fb5d1" font-family="monospace" font-size="13">PUBLIC ORIGINAL REPOS</text>
+<text x="34" y="142" fill="#8ce5f1" font-family="Arial,sans-serif" font-size="36" font-weight="700">—</text>
+<text x="424" y="100" fill="#9fb5d1" font-family="monospace" font-size="13">FOLLOWERS</text>
+<text x="424" y="142" fill="#8ce5f1" font-family="Arial,sans-serif" font-size="36" font-weight="700">—</text>
+<text x="814" y="100" fill="#9fb5d1" font-family="monospace" font-size="13">CONTRIBUTIONS / 365 DAYS</text>
+<text x="814" y="142" fill="#8ce5f1" font-family="Arial,sans-serif" font-size="36" font-weight="700">—</text>
+<text x="34" y="180" font-family="Arial,sans-serif" font-size="15" fill="#cfdaed">Contribution calendar · trailing year</text>
+<rect x="34" y="194" width="1132" height="103" rx="10" stroke="#4a6386" stroke-dasharray="6 7" fill="#111e32"/>
+<text x="600" y="250" text-anchor="middle" fill="#c8daee" font-family="Arial,sans-serif" font-size="17">Awaiting first activity refresh — no metrics yet</text>
+<text x="34" y="326" font-size="12" fill="#a8bad3" font-family="Arial,sans-serif">Run the profile activity workflow to populate this card.</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 169" role="img" aria-labelledby="title">
+<title id="title">SmartMedPharmacy — Desktop · Academic project</title>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0d1b2d"/><stop offset="1" stop-color="#192743"/></linearGradient><radialGradient id="halo"><stop stop-color="#7be3bd" stop-opacity=".19"/><stop offset="1" stop-color="#7be3bd" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="558" height="167" rx="15" fill="url(#g)" stroke="#3a5274" stroke-width="1.5"/>
+<circle cx="473" cy="91" r="74" fill="url(#halo)"/><circle cx="473" cy="91" r="58" fill="none" stroke="#7be3bd" stroke-opacity=".28" stroke-dasharray="2 8"/>
+<path d="M23 31h58" stroke="#7be3bd" stroke-width="4" stroke-linecap="round"/>
+<text x="23" y="82" fill="#eef4ff" font-family="Arial,sans-serif" font-size="25" font-weight="700">SmartMedPharmacy</text>
+<text x="24" y="113" fill="#7be3bd" font-family="Arial,sans-serif" font-size="16">Desktop · Academic project</text>
+<path d="M23 138h338" stroke="#42536f" stroke-width="1"/>
+<rect x="436" y="54" width="74" height="74" rx="18" fill="none" stroke="#7be3bd" stroke-width="3"/><path d="M466 73h14v13h13v14h-13v13h-14v-13h-13V86h13z" fill="#7be3bd"/>
+</svg>
