@@ -18,20 +18,20 @@ jobs:
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
-      - name: Refresh activity card
+      - name: Refresh activity cards
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_OWNER: ${{ github.repository_owner }}
         run: python3 scripts/update_activity.py
-      - name: Commit updated card only when changed
+      - name: Commit updated cards only when changed
         shell: bash
         run: |
-          if git diff --quiet -- assets/activity.svg; then
+          if git diff --quiet -- assets/activity.svg assets/graphs.svg assets/github-trophies.svg; then
             echo "No changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity.svg
-          git commit -m "Refresh profile activity card"
+          git add assets/activity.svg assets/graphs.svg assets/github-trophies.svg
+          git commit -m "Refresh profile activity cards"
           git push

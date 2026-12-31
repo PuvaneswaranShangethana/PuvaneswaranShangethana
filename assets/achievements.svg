@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 168" role="img">
+<defs><linearGradient id="p" x2="1" y2="1"><stop stop-color="#0a1829"/><stop offset="1" stop-color="#1b2442"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="166" rx="20" fill="url(#p)" stroke="#3a5274" stroke-width="1.5"/>
+<rect x="22" y="12" width="274" height="144" rx="14" fill="#122238" stroke="#364d69"/>
+<circle cx="159" cy="56" r="36" fill="#f5bf73" fill-opacity=".10" stroke="#f5bf73" stroke-opacity=".44"/>
+    <path d="M144 37h30v15c0 10-6 17-15 18-9-1-15-8-15-18z" fill="#f5bf73" fill-opacity=".86"/>
+    <path d="M144 42h-9v6c0 8 5 13 12 13m27-19h9v6c0 8-5 13-12 13" fill="none" stroke="#f5bf73" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M159 70v10m-10 1h20" stroke="#f5bf73" stroke-width="4" stroke-linecap="round"/>
+    <path d="M159 44l3 5 6 1-4 4 1 6-6-3-5 3 1-6-5-4 6-1z" fill="#102035"/>
+<text x="159" y="112" fill="#f5bf73" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">HND MERIT</text>
+<text x="159" y="136" fill="#a9b9d1" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle">Pearson BTEC</text>
+<rect x="316" y="12" width="274" height="144" rx="14" fill="#122238" stroke="#364d69"/>
+<circle cx="453" cy="56" r="36" fill="#82def0" fill-opacity=".10" stroke="#82def0" stroke-opacity=".44"/>
+    <path d="M438 37h30v15c0 10-6 17-15 18-9-1-15-8-15-18z" fill="#82def0" fill-opacity=".86"/>
+    <path d="M438 42h-9v6c0 8 5 13 12 13m27-19h9v6c0 8-5 13-12 13" fill="none" stroke="#82def0" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M453 70v10m-10 1h20" stroke="#82def0" stroke-width="4" stroke-linecap="round"/>
+    <path d="M453 44l3 5 6 1-4 4 1 6-6-3-5 3 1-6-5-4 6-1z" fill="#102035"/>
+<text x="453" y="112" fill="#82def0" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">7 DISTINCTIONS</text>
+<text x="453" y="136" fill="#a9b9d1" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle">HND modules</text>
+<rect x="610" y="12" width="274" height="144" rx="14" fill="#122238" stroke="#364d69"/>
+<circle cx="747" cy="56" r="36" fill="#b3a1fa" fill-opacity=".10" stroke="#b3a1fa" stroke-opacity=".44"/>
+    <path d="M732 37h30v15c0 10-6 17-15 18-9-1-15-8-15-18z" fill="#b3a1fa" fill-opacity=".86"/>
+    <path d="M732 42h-9v6c0 8 5 13 12 13m27-19h9v6c0 8-5 13-12 13" fill="none" stroke="#b3a1fa" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M747 70v10m-10 1h20" stroke="#b3a1fa" stroke-width="4" stroke-linecap="round"/>
+    <path d="M747 44l3 5 6 1-4 4 1 6-6-3-5 3 1-6-5-4 6-1z" fill="#102035"/>
+<text x="747" y="112" fill="#b3a1fa" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">FYP COMPLETED</text>
+<text x="747" y="136" fill="#a9b9d1" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle">Academic implementation</text>
+<rect x="904" y="12" width="274" height="144" rx="14" fill="#122238" stroke="#364d69"/>
+<circle cx="1041" cy="56" r="36" fill="#7ce8b5" fill-opacity=".10" stroke="#7ce8b5" stroke-opacity=".44"/>
+    <path d="M1026 37h30v15c0 10-6 17-15 18-9-1-15-8-15-18z" fill="#7ce8b5" fill-opacity=".86"/>
+    <path d="M1026 42h-9v6c0 8 5 13 12 13m27-19h9v6c0 8-5 13-12 13" fill="none" stroke="#7ce8b5" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M1041 70v10m-10 1h20" stroke="#7ce8b5" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1041 44l3 5 6 1-4 4 1 6-6-3-5 3 1-6-5-4 6-1z" fill="#102035"/>
+<text x="1041" y="112" fill="#7ce8b5" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="middle">PORTFOLIO LIVE</text>
+<text x="1041" y="136" fill="#a9b9d1" font-family="Arial,sans-serif" font-size="13" font-weight="400" text-anchor="middle">Vercel deployment</text>
+</svg>
